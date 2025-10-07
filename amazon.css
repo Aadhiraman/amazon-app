@@ -1,0 +1,234 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "roboto",sans-serif;
+}
+html{
+   scroll-behavior: smooth;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 20px;
+    background-color: #0f1111;
+    color:white;
+}
+nav img{
+    height:50px;
+    width:115px;
+}
+#userlocation{
+    display: flex;
+    align-items: center;
+    gap:5px;   
+}
+#userlocation i{
+    margin-top:8px;
+    color:#fff;
+}
+#location p:first-of-type{
+    font-size: 12px;
+}
+#location p:last-of-type{
+    font-size:14px;
+    font-weight:bold;
+}
+#ourproduct{
+    width:60px;
+    outline:none;
+    border:none;
+    font-size: 16px;
+    cursor:pointer;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background-color: #d4d4d4f7;
+    text-align: center;
+}
+#search{
+    display: flex;
+    padding: 5px 0px;
+    width:50%;
+    height:50px;
+}
+#searchinput{
+    height:100%;
+    width:100%;
+    outline:none;
+    border:none;
+    padding: 10px;
+}
+#search-icon{
+    display:flex;
+    justify-content:center ;
+    align-items: center;
+    width: 45px;
+    background-color: #f3a847;
+    color:#333333;
+    font-size: 21px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+
+}
+#cart{
+    font-size: 30px;
+}
+#secondary-nav{
+    background-color: rgba(34,47,61,255);
+    padding:15px;
+    font-weight:400;
+    font-style: normal;
+}
+#menu{
+    display:flex;
+    gap:20px;
+    align-items:center;
+    color:#fff;
+}
+#menu p{
+    font-size: 14px;
+}
+#menu p:last-of-type{
+    margin-left:auto;
+}
+#primeday{
+    width:100%;
+}
+#shopping-item{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:15px;
+    width:100%;
+    background-color: #f3f3f3;
+    padding:20px;
+}
+.product{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    background-color: #ffffff;
+    padding:15px;
+    text-align:center;
+}
+.product p:first-child{
+    font-size: 16px;
+    width:100%;
+    font-weight: bold;
+}
+.product p:last-child{
+    font-size: 16px;
+    width:100%;
+    color:#807bff;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.product img{
+    width:100%;
+    height:auto;
+}
+#moving-forward{
+    background-color: rgba(55,71,90,255);
+    text-align:center;
+    padding:20px;
+    cursor:pointer;
+}
+#moving-forward a{
+    text-decoration: none;
+    color:#ffffff;
+}
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgba(35,47,62,255);
+    padding: 15px 0px;
+}
+.footerlink{
+    display:flex;
+    flex-direction: column;
+    gap:5px;
+    color:#acaba4;
+    font-size: 14px;
+}
+.footerlink p:first-of-type{
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color:#ffffff;
+}
+
+/* Responsive for tablet */
+@media (min-width:768px) and (max-width:1024px){
+    #search{
+        width:40%;
+    }
+    #shopping-item{
+        grid-template-columns: repeat(2,1fr);
+        padding: 0px;
+        gap:0px;
+    }
+}
+/* mobile */
+@media(max-width:767px){
+    .navbar{
+        padding:5px;
+    }
+    .navbar img{
+        height:50px;
+        width: 70px;
+    }
+    #userlocation{
+        display:none;
+    }
+    .navbar p:last-of-type{
+        display:none;
+    }
+    #ourproduct{
+        display:none;
+    }
+    #searchinput{
+        border-top-left-radius: 5px;
+        border-bottom-left-radius: 5px;
+    }
+    #cart{
+        font-size: 18px;
+    }
+    #secondary-nav{
+        padding:8px;
+    }
+    #menu{
+        flex-wrap:wrap;
+        gap:14px;
+    }
+    #menu p:last-of-type{
+        display: none;
+    }
+    #primeday{
+        height: 150px;
+    }
+    #shopping-item{
+        grid-template-columns: repeat(1,1fr);
+        padding:0px;
+        gap:0px;
+    }
+    .product{
+        margin:20px 0px;
+    }
+    .product p:first-child{
+        font-size: 16px;
+    }
+    .product p:last-child{
+        font-size: 14px;
+    }
+    footer{
+        flex-direction: column;
+        align-items: center;
+        gap:20px;
+    }
+    .footerlink{
+        align-items: center;
+    }
+
+}

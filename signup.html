@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon Sign-In</title>
+  <link rel="stylesheet" href="amazon.css" />
+  <style>
+    body {
+      font-family: "Amazon Ember", Arial, sans-serif;
+      background-color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .signin-container {
+      width: 350px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      padding: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      background-color: #fff;
+    }
+
+    .signin-container img {
+      display: block;
+      margin: 0 auto 20px auto;
+      height: 50px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+
+    label {
+      font-weight: bold;
+      font-size: 14px;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #a6a6a6;
+      border-radius: 3px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      width: 100%;
+      background-color: #f0c14b;
+      border: 1px solid #a88734;
+      border-radius: 3px;
+      padding: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .create-account {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .create-account a {
+      text-decoration: none;
+      color: #0066c0;
+    }
+
+    .footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 12px;
+      color: #555;
+    }
+
+    .footer a {
+      color: #0066c0;
+      text-decoration: none;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="signin-container">
+    <img src="amazon_logo_1.jpg" alt="Amazon Logo" />
+    <center><h1>Sign-In</h1></center>
+
+    <form id="loginForm">
+      <label for="email">Email or mobile phone number</label>
+      <input type="text" id="email" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" required />
+
+    <button type="submit">Login</button>
+    </form>
+
+    <p style="font-size:12px;margin-top:10px;">
+      By continuing, you agree to Amazon's <a href="#">Conditions of Use</a> and <a href="#">Privacy Notice</a>.
+    </p>
+
+    <div class="create-account">
+      <p>New to Amazon?</p>
+      <a href="#" id="createAccountBtn">Create your Amazon account</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>
+      <a href="#">Conditions of Use</a> |
+      <a href="#">Privacy Notice</a> |
+      <a href="#">Help</a>
+    </p>
+    <p>© 2025, Aadhiraman Amazon Clone Project</p>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Login Successful!");
+      window.location.href = "amazon.html"; 
+    });
+
+    document.getElementById("createAccountBtn").addEventListener("click", function(e) {
+      e.preventDefault();
+      alert("Redirecting to Sign-Up page (you can add signup form here)");
+    });
+  </script>
+</body>
+</html>
+    

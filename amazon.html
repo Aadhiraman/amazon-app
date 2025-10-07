@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon website</title>
+    <link rel="stylesheet" href="amazon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header id="top">
+        <nav class="navbar">
+            <img src="amozon_logo.png" alt="Amazon logo"/>
+            <div id="userlocation">
+                <i class="fa-solid fa-location-dot"></i>
+                <div id="location">
+                    <p>Deliver</p>
+                    <p>Chennai</p>
+                </div>
+            </div>
+            <div id="search">
+                <select id="ourproduct">
+                        <option value="all">All</option>
+                        <option value="laptop">LAPTOP</option>
+                        <option vlaue="mobile">MOBILES</option>
+                </select>
+                <input type="text"placeholder="search Amazon" id="searchinput"/>
+                <div id="search-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            </div>
+        </div>
+            <p>Sign In</p>
+            <p>orders</p>
+            <i class="fa-solid fa-cart-shopping"
+            style="color:#fff" id="cart"></i>
+     </nav>
+    </header>
+    <nav id="secondary-nav">
+        <div id="menu">
+        <i class="fa-solid fa-bars" style="color:#fff"></i>
+        <p>All</p>
+        <p>Customer service</p>
+        <p>Registry</p>
+        <p>Gift cards</p>
+        <p>sell</p>
+        <p>Shop deals in Electronics</p>
+        </div>
+    </nav>
+    <img src="banner.jpg" alt="amazon prime day" id="primeday">
+    <div id="shopping-item">
+        <div class="product">
+            <p>Shop Trendy T-shirts</p>
+            <img src="tshirt.png" alt="t-shirt">
+            <p>Shop now</p>
+        </div>
+         <div class="product">
+            <p>Shop Durable Bikes</p>
+            <img src="Bike.webp" alt="bike">
+            <p>Shop now</p>
+        </div>
+         <div class="product">
+            <p>Shop The Clothes</p>
+            <img src="clothes.png" alt="clothes">
+            <p>Shop now</p>
+        </div>
+         <div class="product">
+            <p>Shop Protective Helmet</p>
+            <img src="helmet.png" alt="helmet">
+            <p>Shop now</p>
+        </div>
+    </div>
+    <div id="moving-forward">
+        <a href="#top">Back to top</a>
+    </div>
+    <footer>
+        <div class="footerlink">
+            <p>Get to know Us</p>
+            <p>about us</p>
+            <p>careers</p>
+            <p>prss Release</p>
+            <p>Amazon Science</p>
+        </div>
+        <div class="footerlink">
+            <p>Connect with Us</p>
+            <p>Facebook</p>
+            <p>Twitter</p>
+            <p>Instagram</p>
+        </div>
+        <div class="footerlink">
+            <p>Make monet with Us</p>
+            <p>sell on amazon</p>
+            <p>sell under Amazon Accelerator</p>
+            <p>protect and build oyur brand</p>
+            <p>Amazon global Setting</p>
+            <p>Become an affiliate</p>
+            <p>Fullfilment by amazon</p>
+            <p>Advertise your Products</p>
+            <p>Amzon pay on Merchants</p>
+        </div>
+        <div class="footerlink">
+            <p>Let us help you</p>
+            <p>Your account</p>
+            <p>Return center</p>
+            <p>100% purchase protection</p>
+            <p>Amazon App Download</p>
+            <p>Help</p>
+        </div>
+    </footer>
+    <script>
+  // Redirect to signup page if user is not signed up yet
+  if (!localStorage.getItem("isSignedUp")) {
+    window.location.href = "signup.html";
+  }
+</script>
+</body>
+</html>
